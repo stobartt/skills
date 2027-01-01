@@ -1,6 +1,16 @@
 # Composing a coherent screen
 
-Read the sections that match the composition decision being made or reviewed. Apply them to the rendered interface and its actual content; they are relationships to preserve, not a fixed visual style.
+Apply the relevant relationships to the rendered interface and its actual content.
+
+## Visual hierarchy
+
+Identify the first thing a person needs to recognize, the relationship they must understand, and the next place they should look. In a queue this might be the exceptional record, its cause, then a response. In a reading view it might be the title, opening lines, then a quiet way to resume. Check which element actually competes for attention at each step. Treat a predicted reading path as a hypothesis until observed.
+
+Build a type hierarchy from content roles. Compare titles, key values, body copy, annotations, and controls using the actual font, realistic line breaks, and long translations. Size, weight, line spacing, surrounding space, and alignment work together. Keep units and qualifications close enough to travel with their values. If a bold secondary label competes with the value it explains, reduce the label's emphasis before enlarging the value.
+
+Balance the whole screen. A small repeated accent, a dense block of text, or a photograph can outweigh a much larger quiet region. Give unequal regions different visual weight when the task warrants it. When a composition feels unbalanced, change one relationship and compare again with the same content. Check whether a full dataset or a long heading reverses the intended hierarchy.
+
+When visual direction is open, translate a product quality into an observable choice. An editorial introduction might use an expressive type scale and asymmetrical image crop to lead into a story. A frequently scanned index in the same product can retain its typeface and distinctive image treatment with compact, aligned labels. Check recognizability and task performance together.
 
 ## Proportion and density
 

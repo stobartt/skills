@@ -1,6 +1,6 @@
 # Choosing a composition
 
-Read when selecting or changing a screen structure. These are starting models, not mandatory templates.
+Use the table when choosing a structure. For a behavior change within an existing screen, go directly to the affected interaction.
 
 | Human task | Useful starting structure | Keep together | When to choose differently |
 | --- | --- | --- | --- |
@@ -31,7 +31,24 @@ Place actionable errors at the relevant field or group, preserve input, and make
 
 For staged edits, define whether cancellation discards current input, restores applied values, or retains a draft. Match the wording and feedback to that effect. Dismissing a form is a separate transition from applying its changes. In an autosaving form, make clear which edits become effective immediately and what recovery remains available.
 
-For bulk operations, distinguish ready, invalid, skipped, and completed items. Keep a record in place while the person edits it, even if a correction changes its filter membership. Keep corrections attached to their records, state the scope before applying changes, and make partial success understandable. A retry processes unfinished work; it must not duplicate completed work or silently overwrite existing records.
+For bulk operations, distinguish ready, invalid, skipped, pending, and completed items. Keep a record in place while the person edits it, even if a correction changes its filter membership. Keep corrections attached to their records. When the last error leaves a filtered view, show any remaining work.
+
+Before applying or retrying, show exactly which records are affected, including those outside the current view. Distinguish creation from replacement. Resolve matches with existing records before overwriting them. Retry only ready unfinished items, leaving skipped and completed records untouched.
+
+## Asynchronous changes
+
+Track the affected object, what the person intended, and what the system has confirmed. Show progress at the scope of the operation. Keep unrelated work available. Match feedback to the evidence available from the product.
+
+| Situation | Interaction and recovery |
+| --- | --- |
+| An action is pending | Prevent a second activation from repeating the operation or acting on a newly selected object. Let the person see which work is in flight. |
+| The request timed out after submission | Preserve the input and explain that the outcome is unknown. Offer a status check or reconciliation using the product's actual capabilities. Offer resubmission when the outcome or safe retry behavior is established. |
+| Responses arrive out of order | Apply results to the matching object, query, and revision. Keep a late response from replacing newer input, selection, or results. |
+| An optimistic update fails | Reconcile the affected change with confirmed data, preserve subsequent edits, and make the failed work available to correct or retry. |
+| Another person changed the same data | Surface the conflict and preserve local work. Offer supported ways to compare, merge, or choose versions before replacement. |
+| Only part of a collection loaded | Distinguish the loaded subset from the full result, qualify counts and totals, and identify what a batch action or export will include. |
+
+If the interface cannot determine whether a change took effect, identify the missing product capability. Avoid promising recovery, synchronization, or safe retries that the system cannot provide.
 
 ## Workspaces and supporting panes
 
@@ -51,13 +68,15 @@ Use real or clearly identified sample data. Group measures by the decisions they
 
 Use inline disclosure for nearby detail, a menu for a choice of actions, a popover for brief contextual work, and a dialog when focused attention or a distinct subtask warrants interruption. A larger page may be better for substantial editing or comparison. Pick the smallest surface that comfortably supports the task, not the smallest possible box.
 
-The floating surface must remain distinguishable from its surroundings. Keep its anchor stable, padding sufficient, placement within available space, and focus and dismissal predictable. Preserve entered data where appropriate. Avoid stacking interruptions that obscure the original task.
+Keep the floating surface distinct from its surroundings and its anchor stable. Make room for content within the available space. For modal dialogs, move focus to a useful starting point inside, contain keyboard navigation while open, and return focus to the invoker or a logical successor on dismissal. For a difficult-to-reverse action, consider starting on the safer choice. Name both choices by their outcomes and preserve entered data according to the dismissal rule.
 
 ## Adapting size and input
 
 Use extra space for useful comparison or context. In smaller space, change panel order or sequence while retaining the selected object and return position. Ensure that essential actions remain reachable with the on-screen keyboard open.
 
-A remote needs visible focus and predictable travel between regions; touch needs adequate targets; a keyboard needs a coherent traversal order; voice needs recognizable options and correction. Follow platform conventions rather than imitating mouse hover where no hover exists.
+A remote needs visible focus and predictable travel between regions. Touch needs adequate targets. Voice needs recognizable options and correction. Give keyboard users a coherent traversal order and distinguish focus from selection. Arrowing through choices can preview content when updates are immediate. For slow or consequential changes, let people navigate before activating a choice.
+
+On the web, provide a single-pointer route to the same result as dragging where required, such as a **Move to** menu usable by click or tap. Check this path independently of keyboard commands. Follow target-platform conventions for other input methods.
 
 ## Familiar interaction patterns
 

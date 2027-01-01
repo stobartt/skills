@@ -21,12 +21,24 @@ Use for a review or before handing off an interface change. Select checks releva
 | Is overflow intentional? | The last item, focused control, and full important values are reachable | Clipped content with no clear continuation, competing scroll regions, an inaccessible footer |
 | Does adaptation preserve the task? | Relevant themes, narrower windows, larger text, and input methods reach the same outcome | Missing functions, overlapping panels, illegible values, keyboard traps |
 | Can assistive technology identify each affected control? | Inspect its name, role, and applicable state or value in the platform's accessibility tree. Check the exposed state or value again after it changes. | An icon-only button has no accessible name, or a switch shown as on exposes the off state |
+| Can people operate the task through each required input? | Traverse without a pointer, then try touch or clicks alone. Check focus separately from selection. Try a destination beyond the viewport. | A fixed panel hides focus, navigation triggers an unintended action, or a keyboard shortcut is the only alternative to dragging |
+| Is dynamic feedback available without moving focus? | For status messages, check that assistive technology can present the changed result in context. Verify actual announcements when a screen reader is available. Check what evidence of the outcome remains after transient feedback disappears. | A visual-only alert, a silent result count, repeated announcements, or a status update that interrupts input |
 
 Inspect combined states where they can conflict: selected and hovered, adjacent keyboard focus, invalid and focused, loading after submission, menu-to-dialog handoff, and closing during navigation. Check surfaces against their actual neighbors, text and icons at the intended viewing scale, and content against its intended container. Two regions that expanded together can conceal overflow. For a changed palette or boundary, revisit the affected grouping, state, and layer in the rendered result; compare wrapped labels and enlarged text where alignment matters. Use the relevant [composition guidance](composition.md) to diagnose the observed relationship.
 
 ## Interruption and resumption
 
-Start a task, leave for another section, return, and continue. Check Escape, window closure, explicit cancellation, and restart separately where applicable. Observe retained input, selection, filters, reading position, committed changes, and restored focus against the intended state lifetime. Saving an unfinished draft must remain distinguishable from applying changes. Check rapid repetition and interruption during opening, closing, and pending operations.
+Start a task, leave for another section, return, and continue. Check Escape, window closure, explicit cancellation, and restart separately where applicable. Observe retained input, selection, filters, reading position, committed changes, and restored focus against the intended state lifetime. Saving an unfinished draft must remain distinguishable from applying changes.
+
+After dismissing a dialog or removing the focused item, check where focus lands, including when the last item disappears. Hold an activation key across a selection change. Verify that one intended action cannot affect the next record. In a review, use an isolated copy or designated test data for changes.
+
+For [asynchronous changes](patterns.md#asynchronous-changes), exercise the relevant interruption where possible. Change queries before the first result arrives, switch objects while saving, or compare a rejected submission with a lost response. Verify which version the person sees, what remains editable, and whether a retry could duplicate work. Separate observed results from cases that need controlled conditions.
+
+## Task observation
+
+When actual usability is in scope, give representative participants a realistic goal without hints about the controls. Define the correct outcome in advance. For a comparison, use equivalent tasks and data, and account for familiarity with the first version. Observe completion, mistakes, recovery, help, abandonment, and time where speed matters.
+
+Ask what participants believe happened before revealing the actual result. Check that belief against the resulting state. Someone who thinks a draft was sent has experienced a consequential failure even if every control worked as designed. Report the task, conditions, and limits of the observations. Without participants, describe the expert walkthrough and the remaining questions.
 
 ## Findings and coverage
 

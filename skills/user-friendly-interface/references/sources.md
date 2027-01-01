@@ -1,6 +1,12 @@
 # Sources and visual references
 
-Reviewed November 1, 2026. This is an independent synthesis, not a skill issued or endorsed by these organizations. Guidance is paraphrased; source text and visual examples remain with their authors. Recheck the relevant primary source when platform guidance or a measurable requirement matters.
+This independent synthesis paraphrases the sources below. Their authors retain their original text and visual examples. Recheck the relevant primary source when platform guidance or a measurable requirement matters.
+
+## Choosing and assessing an approach
+
+- [Design Council — Double Diamond](https://www.designcouncil.org.uk/resources/the-double-diamond/) describes exploring the problem, comparing approaches, and testing promising solutions. Use the parts that resolve an open decision.
+- [Carbon — Typography](https://www.carbondesignsystem.com/building-blocks/foundations/typography/overview) illustrates how hierarchy and expression vary between operational and editorial contexts. Its type scale is calibrated to its own typeface.
+- [GOV.UK — Moderated usability testing](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing) and [usability benchmarking](https://www.gov.uk/service-manual/measuring-success/usability-benchmarking-a-website-or-whole-service) explain neutral tasks, observed success, false confidence, and comparisons. Select measures that reflect the actual task.
 
 ## Principles and their scope
 
@@ -52,6 +58,10 @@ The sources below document product behavior. They do not establish that a partic
 - [Slack: Message display](https://slack.com/help/articles/213893898-Change-how-messages-are-displayed): inspect the relationship between author identity, grouping, and reading density. A preference offered by one product is not a requirement to expose the same setting elsewhere.
 
 ## Accessibility and color
+
+- [W3C APG — Keyboard interface](https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/) and [modal dialogs](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/) cover focus, selection, and logical destinations after dismissal. These are pattern-specific implementation recommendations.
+- [WCAG 2.2 — Dragging movements](https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html) covers single-pointer alternatives with exceptions for essential dragging and unmodified user-agent behavior. Keyboard access is a separate check.
+- [Focus not obscured, minimum](https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html) concerns focused controls entirely hidden by author-created content. [Status messages](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html) covers programmatically available feedback without a change of focus. Apply each criterion within its stated scope.
 
 - Check that web controls expose their name, role, and applicable state or value, including changes after interaction. [WCAG 2.2, Name, Role, Value](https://www.w3.org/WAI/WCAG22/Understanding/name-role-value.html)
 - [WCAG 2.2: Contrast minimum](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html): evaluate text against its actual background. Size and weight affect the applicable threshold; text contrast alone does not establish full accessibility.

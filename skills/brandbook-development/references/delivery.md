@@ -4,7 +4,7 @@ Use the sections relevant to the requested assets and publication medium. During
 
 ## Asset preparation
 
-Preserve editable sources where available. Select output formats by content and intended use:
+Preserve editable sources and derive variants from approved masters. Generate artwork for a missing asset or an intentional design change within the brief. Choose formats by content and intended use.
 
 | Asset or use | Preparation decisions |
 | --- | --- |
@@ -12,42 +12,50 @@ Preserve editable sources where available. Select output formats by content and 
 | Raster relief, light, or texture | Retain a lossless master and required transparency. Export the requested web formats with enough resolution for target display density. |
 | Favicon | Select formats and dimensions supported by the target browsers. The guide's image format and the browser icon's format can differ. |
 | Installation, PWA, or store icon | Consult the target platform's current requirements for shape, safe area, background, dimensions, and transparency. |
-| Print | Use the agreed production process, color profile, dimensions, and printer specifications. Treat missing production values as unresolved; HEX alone does not determine a unique CMYK or Pantone equivalent. |
+| Print | Use the agreed production process, color profile, dimensions, and printer specifications. Treat CMYK or spot-color values as unresolved when the production specification gives only HEX. |
 
 Measure clear space from the edges specified for that logo variant in the brand's approved guide or annotated master. Account for any exclusions, such as a trademark symbol, and any clear space built into the file. When developing a new rule, choose a reference edge, such as the visible contour, and test the proposed spacing in a representative application. Use the same geometry for dimensioned diagrams and label schematic illustrations as such. For symbol-and-name combinations, define the relevant size relationship, spacing, alignment, and permitted arrangements in the project's units.
 
-Establish minimum sizes by inspecting the actual mark on its intended surface and show the claimed boundary size among the examples. Give delivered variants, including monochrome versions when present, a visible selection rule and representative use. Compare applicable theme variants side by side: each needs appropriate optical weight and contrast, which simple dimming or inversion may not preserve.
+Establish minimum sizes by inspecting the actual mark on its intended surface and show the claimed boundary size among the examples. Give delivered variants, including monochrome versions when present, a visible selection rule and representative use. Compare theme variants side by side for optical weight and contrast.
 
-For transparency and compression, inspect the alpha channel, ordinary compositing on representative backgrounds, edges, internal openings, and color at the intended size. Confirm whether a visible defect belongs to the file or its preview before altering the master. File size alone does not establish export quality.
+For transparency and compression, inspect the alpha channel, ordinary compositing on representative backgrounds, edges, internal openings, and color at the intended size. Confirm whether a visible defect belongs to the file or its preview before altering the master.
 
-Use project tokens and file metadata as sources of truth where available. Give each asset a distinguishable filename and state its use, theme or background, format, and dimensions. For recurring updates, derive the catalog from those sources and use repeatable exports with integrity checks. A one-off package can use a documented manual export.
+Check which tokens and masters govern the published values. Use file metadata to verify the exports against them. Give each asset a distinguishable filename and state its use, theme or background, format, and dimensions. For recurring updates, derive the catalog from those sources and use repeatable exports with integrity checks. A one-off package can use a documented manual export.
 
-Confirm permission to redistribute included third-party assets and font files; reference restricted resources through their authorized source instead.
+Confirm permission to redistribute included third-party assets and font files. Link restricted resources at their authorized source.
+
+## Typography
+
+Define type roles with the family, weight, style, size, line height, and spacing they use. Compare how candidate typefaces express the intended character and whether their letterforms stay distinguishable at working sizes. Test actual titles, body text, labels, and data. For every required language, inspect glyph coverage and rendering in the weights and styles people will use, including Cyrillic when relevant. Check punctuation, diacritics, and the line breaks of long names and translations at real widths.
+
+Choose numeral widths and forms by use. For example, check tabular figures for aligned columns and choose lining or old-style figures to suit the surrounding type. Render actual values with currency, decimals, and signs to verify alignment and spacing.
+
+Specify the fallback and test with the primary font unavailable. Inspect missing glyphs, changes to line breaks or hierarchy, and overflow in constrained layouts. Check the terms for the exact font version and the intended installation, embedding, and redistribution. Document where readers can obtain the font and any applicable attribution or usage conditions.
 
 ## Guide presentation
 
-Make variant comparison, selection rules, and downloads easy to find. On a long web page, provide a table of contents and direct section links. Label intentional misuse in words as well as visually. Keep demonstrations of light and dark variants local to their examples unless the reader explicitly changes the product theme.
+Put frequent reader decisions near the entry point, with the rule, example, and actual downloadable files together. Make variants easy to compare. On a long web page, provide a table of contents and direct section links. Label intentional misuse in words as well as visually. Keep demonstrations of light and dark variants local to their examples unless the reader explicitly changes the product theme.
 
-For a web guide, use semantic headings, keyboard access, visible focus, readable line lengths, and layouts that work on narrow screens. Give a standalone brand image an accessible name; an image beside the same brand name may be decorative. Report copying success only after the operation succeeds, and leave the value available for manual copying on failure.
+For a web guide, use semantic headings, keyboard access, visible focus, readable line lengths, and layouts that work on narrow screens. Give a standalone brand image an accessible name. An image beside the same brand name may be decorative. Report copying success only after the operation succeeds, and leave the value available for manual copying on failure.
 
-Check contrast between the actual adjacent colors. WCAG's exception for logo text does not extend to ordinary guide text or controls. A ratio for one flat color pair does not assess a multitone image or certify the whole guide.
+Check contrast between the actual adjacent colors. Apply the relevant WCAG criteria to ordinary guide text and controls, including when they sit beside exempt logo text. In a multitone image, check representative areas where the colors meet and identify the tested conditions.
 
-For PDF or other document delivery, keep navigation, examples, and file references usable in the delivered format. Inspect the rendered document rather than inferring layout quality from its source.
+For PDF or other document delivery, check navigation, examples, and file references in the rendered document.
 
 ## Delivery checks
 
-Select checks by the affected scope and medium. Correct observed defects within the authorized work and repeat the affected checks; identify outcomes that available evidence cannot establish.
+Select checks by the affected scope and medium. Correct observed defects within the authorized work and repeat the affected checks. Identify outcomes that require unavailable evidence.
 
 | Area | Observable evidence |
 | --- | --- |
-| Files and package | Open each affected deliverable; confirm its actual format, dimensions, transparency, and agreement with the master. Inspect archive contents separately from the link to the archive. |
-| Real use | Inspect the mark at its claimed minimum size and on target backgrounds. Check a favicon in a browser tab. Match the variant to the surface's owner: the tab and the application can use different themes. |
+| Files and package | Open copies of the delivered files with only the recipient's documented prerequisites. Check actual format, dimensions, transparency, and agreement with the master without the author's local fonts, paths, or editor settings. Inspect the extracted archive contents and the download link. |
+| Real use | Inspect the mark at its claimed minimum size, on target backgrounds, and in the way recipients embed or place it. For SVG delivered for an HTML `<img>` or CSS background, load the shipped file in that context and look for missing fonts, styles, or artwork and clipped bounds. When a favicon is in scope, check it in the browser tab under the tab's own theme. |
 | Values and rights | Trace published values to their current sources. Check that links reach the stated material and included third-party files have applicable redistribution terms. |
 | Web guide | Exercise relevant themes, narrow layouts, keyboard operation, direct section links, back navigation, copying success/failure, and downloads. Downloaded contents must match the named resources. |
 | Document guide | Render and inspect the final pages, including examples, page boundaries, navigation, and resource links. Check production specifications when print is in scope. |
 
 ## Reader handoff
 
-When the task includes validating the guide's usability, give a representative reader an application task with an observable result: choose the appropriate variant, obtain its file, and apply the relevant rule without the author's explanation. Observe where they hesitate or need missing information and identify the guidance to improve. Select tasks from the project's actual uses; [GOV.UK's testing method](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing) explains how to set goals without giving away the solution.
+To test independent use of the guide, ask a representative reader, such as a designer, to produce a real application that is absent from the worked examples. Let them choose a variant, obtain its file, and apply the guide without coaching. Check the result against the applicable rules and observe where missing guidance or resources forced a guess or a request for help.
 
-Report technical checks, visual inspection, and reader testing separately, with the tested conditions and remaining uncertainty. When no reader is available, use an expert walkthrough and label it as such. A screenshot establishes appearance in that captured state; it does not establish working downloads or complete accessibility.
+Report which technical, visual, and reader checks ran and under what conditions. When no reader is available, label the evidence as an expert walkthrough. Use screenshots as evidence of the captured appearance, and check interactions or downloads in the delivered guide. For the brand audience's perception or recognition, use the [audience checks](concept.md#check-perception-and-recognition).
